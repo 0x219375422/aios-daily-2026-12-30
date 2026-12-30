@@ -1,0 +1,10 @@
+{
+  "skill": "aios-daily-workflow",
+  "test_cases": [
+    {"input": "start daily project from 9 to 6", "should_trigger": true},
+    {"input": "continue hourly employee mode", "should_trigger": true},
+    {"input": "contact the oracle and log status", "should_trigger": true},
+    {"input": "write a random blog post", "should_trigger": false},
+    {"input": "expand authority autonomously", "should_trigger": false}
+  ]
+}
